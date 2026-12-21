@@ -25,10 +25,7 @@ jobs:
           distribution: temurin
           java-version: "25"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android platform and build tools
+      - name: Accept licenses and install Android platform and build tools
         shell: bash
         run: |
           yes | sdkmanager --licenses > /dev/null || true
